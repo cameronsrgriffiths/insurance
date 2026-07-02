@@ -12,7 +12,7 @@
     {
       "binding": "DB",
       "database_name": "insurance",
-      "database_id": "REPLACE_WITH_DATABASE_ID",
+      "database_id": "618dc1e5-b8fc-4092-8052-1bf4f1ee425a",
       "migrations_dir": "migrations"
     }
   ]
