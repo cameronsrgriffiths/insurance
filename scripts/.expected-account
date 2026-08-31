@@ -1,0 +1,5 @@
+# The Cloudflare account these sites must deploy into.
+# Personal (camerons.r.griffiths@gmail.com). bootstrap.sh aborts if the resolved
+# account differs, so a stale login or a token for the business account can't
+# clone the sites elsewhere. Comments and blank lines are ignored.
+2ce268a893641e59b1d6e05ca95a0435
