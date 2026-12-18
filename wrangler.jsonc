@@ -1,6 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "insurance",
+  "account_id": "2ce268a893641e59b1d6e05ca95a0435",
   "compatibility_date": "2025-06-01",
   "compatibility_flags": ["nodejs_compat"],
   "main": "./workers/app.ts",
